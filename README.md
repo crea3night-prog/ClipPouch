@@ -25,10 +25,10 @@ Get the official signed APK from the **[Releases](../../releases/latest)** page.
 ---
 
 ### Screenshots
-<img width="1080" height="2400" alt="Screenshot_01" src="https://github.com/user-attachments/assets/61ea636e-aec4-415b-bdb7-6437df9f2495" />
-<img width="1080" height="2400" alt="Screenshot_02" src="https://github.com/user-attachments/assets/b7fc0bb6-dbd3-4377-8ca7-dd9035a241c3" />
-<img width="1080" height="2400" alt="Screenshot_04" src="https://github.com/user-attachments/assets/d0023e1c-628d-498a-89b9-09a410e3a166" />
-<img width="1080" height="2400" alt="Screenshot_05" src="https://github.com/user-attachments/assets/6e14182c-356e-4379-8205-bd3dc90ed0e2" />
+<img width="210" alt="Screenshot_01" src="https://github.com/user-attachments/assets/61ea636e-aec4-415b-bdb7-6437df9f2495" />
+<img width="210" alt="Screenshot_02" src="https://github.com/user-attachments/assets/b7fc0bb6-dbd3-4377-8ca7-dd9035a241c3" />
+<img width="210" alt="Screenshot_04" src="https://github.com/user-attachments/assets/d0023e1c-628d-498a-89b9-09a410e3a166" />
+<img width="210" alt="Screenshot_05" src="https://github.com/user-attachments/assets/6e14182c-356e-4379-8205-bd3dc90ed0e2" />
 
 ---
 
