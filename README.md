@@ -16,7 +16,7 @@
 ---
 
 ### Download Latest Version
-Get the official signed APK from the **[Releases](../../releases/latest)** page.
+Get the official signed APK from the **[Releases](https://github.com/crea3night-prog/ClipPouch/releases)** page.
 
 1. Download the `.apk` file to your Android device.
 2. Open the file and allow installation from unknown sources if prompted.
